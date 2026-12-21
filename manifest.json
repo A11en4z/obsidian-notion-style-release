@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-notion-style",
+  "name": "obsidian-notion-style",
+  "version": "1.2.0",
+  "minAppVersion": "1.13.0",
+  "description": "Notion 风格的任务、日期提醒、块编辑与本地 Markdown 笔记管理。",
+  "author": "A11en4z",
+  "authorUrl": "https://github.com/A11en4z",
+  "isDesktopOnly": true
+}
