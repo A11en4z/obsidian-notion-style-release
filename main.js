@@ -7583,7 +7583,7 @@ function completedSectionName(value) {
   return (value != null ? value : "").trim().replace(/^#+\s*/, "").trim() || DEFAULT_COMPLETED_SECTION;
 }
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/index.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/index.js
 var en_exports = {};
 __export(en_exports, {
   Chrono: () => Chrono,
@@ -7600,7 +7600,7 @@ __export(en_exports, {
   strict: () => strict
 });
 
-// ../../node_modules/chrono-node/dist/esm/types.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/types.js
 var Meridiem;
 (function(Meridiem2) {
   Meridiem2[Meridiem2["AM"] = 0] = "AM";
@@ -7632,7 +7632,7 @@ var Month;
   Month2[Month2["DECEMBER"] = 12] = "DECEMBER";
 })(Month || (Month = {}));
 
-// ../../node_modules/chrono-node/dist/esm/utils/dates.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/utils/dates.js
 function assignSimilarDate(component, target) {
   component.assign("day", target.getDate());
   component.assign("month", target.getMonth() + 1);
@@ -7658,7 +7658,7 @@ function implySimilarTime(component, target) {
   component.imply("meridiem", target.getHours() < 12 ? Meridiem.AM : Meridiem.PM);
 }
 
-// ../../node_modules/chrono-node/dist/esm/timezone.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/timezone.js
 var TIMEZONE_ABBR_MAP = {
   ACDT: 630,
   ACST: 570,
@@ -7928,7 +7928,7 @@ function toTimezoneOffset(timezoneInput, date, timezoneOverrides = {}) {
   return matchedTimezone.timezoneOffsetNonDst;
 }
 
-// ../../node_modules/chrono-node/dist/esm/calculation/duration.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/calculation/duration.js
 var EmptyDuration = {
   day: 0,
   second: 0,
@@ -8059,7 +8059,7 @@ function reverseDuration(duration) {
   return reversed;
 }
 
-// ../../node_modules/chrono-node/dist/esm/results.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/results.js
 var ReferenceWithTimezone = class _ReferenceWithTimezone {
   constructor(instant2, timezoneOffset) {
     __publicField(this, "instant");
@@ -8344,7 +8344,7 @@ var ParsingResult = class _ParsingResult {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/utils/pattern.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/utils/pattern.js
 function repeatedTimeunitPattern(prefix, singleTimeunitPattern, connectorPattern = "\\s{0,5},?\\s{0,5}") {
   const singleTimeunitPatternNoCapture = singleTimeunitPattern.replace(/\((?!\?)/g, "(?:");
   return `${prefix}${singleTimeunitPatternNoCapture}(?:${connectorPattern}${singleTimeunitPatternNoCapture}){0,10}`;
@@ -8365,7 +8365,7 @@ function matchAnyPattern(dictionary) {
   return `(?:${joinedTerms})`;
 }
 
-// ../../node_modules/chrono-node/dist/esm/calculation/years.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/calculation/years.js
 function findMostLikelyADYear(yearNumber) {
   if (yearNumber < 100) {
     if (yearNumber > 50) {
@@ -8390,7 +8390,7 @@ function findYearClosestToRef(refDate, day, month) {
   return date.getFullYear();
 }
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/constants.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/constants.js
 var WEEKDAY_DICTIONARY = {
   sunday: 0,
   sun: 0,
@@ -8642,7 +8642,7 @@ function collectDateTimeFragment(fragments, match) {
   fragments[unit] = num;
 }
 
-// ../../node_modules/chrono-node/dist/esm/common/parsers/AbstractParserWithWordBoundary.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/parsers/AbstractParserWithWordBoundary.js
 var AbstractParserWithWordBoundaryChecking = class {
   constructor() {
     __publicField(this, "cachedInnerPattern", null);
@@ -8676,7 +8676,7 @@ var AbstractParserWithWordBoundaryChecking = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitWithinFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitWithinFormatParser.js
 var PATTERN_WITH_OPTIONAL_PREFIX = new RegExp(`(?:(?:within|in|for)\\s*)?(?:(?:about|around|roughly|approximately|just)\\s*(?:~\\s*)?)?(${TIME_UNITS_PATTERN})(?=\\W|$)`, "i");
 var PATTERN_WITH_PREFIX = new RegExp(`(?:within|in|for)\\s*(?:(?:about|around|roughly|approximately|just)\\s*(?:~\\s*)?)?(${TIME_UNITS_PATTERN})(?=\\W|$)`, "i");
 var PATTERN_WITH_PREFIX_STRICT = new RegExp(`(?:within|in|for)\\s*(?:(?:about|around|roughly|approximately|just)\\s*(?:~\\s*)?)?(${TIME_UNITS_NO_ABBR_PATTERN})(?=\\W|$)`, "i");
@@ -8704,7 +8704,7 @@ var ENTimeUnitWithinFormatParser = class extends AbstractParserWithWordBoundaryC
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENMonthNameLittleEndianParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENMonthNameLittleEndianParser.js
 var PATTERN = new RegExp(`(?:on\\s{0,3})?(${ORDINAL_NUMBER_PATTERN})(?:\\s{0,3}(?:to|\\-|\\\u2013|until|through|till)\\s{0,3}(${ORDINAL_NUMBER_PATTERN}))?(?:-|/|\\s{0,3}(?:of)?\\s{0,3})(${matchAnyPattern(MONTH_DICTIONARY)})(?:(?:-|/|,?\\s{0,3})(${YEAR_PATTERN}(?!\\w)))?(?=\\W|$)`, "i");
 var DATE_GROUP = 1;
 var DATE_TO_GROUP = 2;
@@ -8740,7 +8740,7 @@ var ENMonthNameLittleEndianParser = class extends AbstractParserWithWordBoundary
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENMonthNameMiddleEndianParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENMonthNameMiddleEndianParser.js
 var PATTERN2 = new RegExp(`(${matchAnyPattern(MONTH_DICTIONARY)})(?:-|/|\\s*,?\\s*)(${ORDINAL_NUMBER_PATTERN})(?!\\s*(?:am|pm))\\s*(?:(?:to|\\-)\\s*(${ORDINAL_NUMBER_PATTERN})\\s*)?(?:(?:-|/|\\s*,\\s*|\\s+)(${YEAR_PATTERN}))?(?=\\W|$)(?!\\:\\d)`, "i");
 var MONTH_NAME_GROUP2 = 1;
 var DATE_GROUP2 = 2;
@@ -8789,7 +8789,7 @@ var ENMonthNameMiddleEndianParser = class extends AbstractParserWithWordBoundary
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENMonthNameParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENMonthNameParser.js
 var PATTERN3 = new RegExp(`((?:in)\\s*)?(${matchAnyPattern(MONTH_DICTIONARY)})\\s*(?:(?:,|-|of)?\\s*(${YEAR_PATTERN})?)?(?=[^\\s\\w]|\\s+[^0-9]|\\s+$|$)`, "i");
 var PREFIX_GROUP = 1;
 var MONTH_NAME_GROUP3 = 2;
@@ -8819,7 +8819,7 @@ var ENMonthNameParser = class extends AbstractParserWithWordBoundaryChecking {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENYearMonthDayParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENYearMonthDayParser.js
 var PATTERN4 = new RegExp(`([0-9]{4})[-\\.\\/\\s](?:(${matchAnyPattern(MONTH_DICTIONARY)})|([0-9]{1,2}))[-\\.\\/\\s]([0-9]{1,2})(?=\\W|$)`, "i");
 var YEAR_NUMBER_GROUP = 1;
 var MONTH_NAME_GROUP4 = 2;
@@ -8857,7 +8857,7 @@ var ENYearMonthDayParser = class extends AbstractParserWithWordBoundaryChecking 
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENYearMonthNameParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENYearMonthNameParser.js
 var YEAR_PATTERN2 = `(?:[1-9][0-9]{0,3}\\s{0,2}(?:BE|AD|BC|BCE|CE)|[1-9][0-9]{3})`;
 var PATTERN5 = new RegExp(`(${YEAR_PATTERN2})(?:\\s*[-.\\/,]?\\s*|\\s+of\\s+)(${matchAnyPattern(MONTH_DICTIONARY)})(?=[^\\s\\w]|\\s+[^0-9]|\\s+$|$)`, "i");
 var YEAR_GROUP4 = 1;
@@ -8879,7 +8879,7 @@ var ENYearMonthNameParser = class extends AbstractParserWithWordBoundaryChecking
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENSlashMonthFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENSlashMonthFormatParser.js
 var PATTERN6 = new RegExp("([0-9]|0[1-9]|1[012])/([0-9]{4})", "i");
 var MONTH_GROUP = 1;
 var YEAR_GROUP5 = 2;
@@ -8897,7 +8897,7 @@ var ENSlashMonthFormatParser = class extends AbstractParserWithWordBoundaryCheck
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/parsers/AbstractTimeExpressionParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/parsers/AbstractTimeExpressionParser.js
 function primaryTimePattern(leftBoundary, primaryPrefix, primarySuffix, flags) {
   return new RegExp(`${leftBoundary}${primaryPrefix}(\\d{1,4})(?:(?:\\.|:|\uFF1A)(\\d{1,2})(?:(?::|\uFF1A)(\\d{2})(?:\\.(\\d{1,6}))?)?)?(?:\\s*(a\\.m\\.|p\\.m\\.|am?|pm?))?${primarySuffix}`, flags);
 }
@@ -9199,7 +9199,7 @@ var AbstractTimeExpressionParser = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeExpressionParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeExpressionParser.js
 var ENTimeExpressionParser = class extends AbstractTimeExpressionParser {
   constructor(strictMode) {
     super(strictMode);
@@ -9252,7 +9252,7 @@ var ENTimeExpressionParser = class extends AbstractTimeExpressionParser {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitAgoFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitAgoFormatParser.js
 var PATTERN7 = new RegExp(`(${TIME_UNITS_PATTERN})\\s{0,5}(?:ago|before|earlier)(?=\\W|$)`, "i");
 var STRICT_PATTERN = new RegExp(`(${TIME_UNITS_NO_ABBR_PATTERN})\\s{0,5}(?:ago|before|earlier)(?=\\W|$)`, "i");
 var ENTimeUnitAgoFormatParser = class extends AbstractParserWithWordBoundaryChecking {
@@ -9273,7 +9273,7 @@ var ENTimeUnitAgoFormatParser = class extends AbstractParserWithWordBoundaryChec
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitLaterFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitLaterFormatParser.js
 var PATTERN8 = new RegExp(`(${TIME_UNITS_PATTERN})\\s{0,5}(?:later|after|from now|henceforth|forward|out)(?=(?:\\W|$))`, "i");
 var STRICT_PATTERN2 = new RegExp(`(${TIME_UNITS_NO_ABBR_PATTERN})\\s{0,5}(later|after|from now)(?=\\W|$)`, "i");
 var GROUP_NUM_TIMEUNITS = 1;
@@ -9295,7 +9295,7 @@ var ENTimeUnitLaterFormatParser = class extends AbstractParserWithWordBoundaryCh
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/abstractRefiners.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/abstractRefiners.js
 var Filter = class {
   refine(context, results) {
     return results.filter((r) => this.isValid(context, r));
@@ -9332,7 +9332,7 @@ var MergingRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/AbstractMergeDateRangeRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/AbstractMergeDateRangeRefiner.js
 var AbstractMergeDateRangeRefiner = class extends MergingRefiner {
   shouldMergeResults(textBetween, currentResult, nextResult) {
     return !currentResult.end && !nextResult.end && textBetween.match(this.patternBetween()) != null;
@@ -9386,14 +9386,14 @@ var AbstractMergeDateRangeRefiner = class extends MergingRefiner {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeDateRangeRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeDateRangeRefiner.js
 var ENMergeDateRangeRefiner = class extends AbstractMergeDateRangeRefiner {
   patternBetween() {
     return /^\s*(to|-|–|until|through|till)\s*$/i;
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/calculation/mergingCalculation.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/calculation/mergingCalculation.js
 function mergeDateTimeResult(dateResult, timeResult) {
   const result = dateResult.clone();
   const beginDate = dateResult.start;
@@ -9459,7 +9459,7 @@ function mergeDateTimeComponent(dateComponent, timeComponent) {
   return dateTimeComponent;
 }
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/AbstractMergeDateTimeRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/AbstractMergeDateTimeRefiner.js
 var AbstractMergeDateTimeRefiner = class extends MergingRefiner {
   shouldMergeResults(textBetween, currentResult, nextResult) {
     const isDateThenTime = currentResult.start.isOnlyDate() && nextResult.start.isOnlyTime();
@@ -9477,14 +9477,14 @@ var AbstractMergeDateTimeRefiner = class extends MergingRefiner {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeDateTimeRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeDateTimeRefiner.js
 var ENMergeDateTimeRefiner = class extends AbstractMergeDateTimeRefiner {
   patternBetween() {
     return new RegExp("^\\s*(T|at|after|before|on|of|,|-|\\.|\u2219|:)?\\s*$");
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/ExtractTimezoneAbbrRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/ExtractTimezoneAbbrRefiner.js
 var TIMEZONE_NAME_PATTERN = new RegExp("^\\s*,?\\s*\\(?([A-Z]{2,4})\\)?(?=\\W|$)", "i");
 var ExtractTimezoneAbbrRefiner = class {
   constructor(timezoneOverrides) {
@@ -9537,7 +9537,7 @@ var ExtractTimezoneAbbrRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/ExtractTimezoneOffsetRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/ExtractTimezoneOffsetRefiner.js
 var TIMEZONE_OFFSET_PATTERN = new RegExp("^\\s*(?:\\(?(?:GMT|UTC)\\s?)?([+-])(\\d{1,2})(?::?(\\d{2}))?\\)?", "i");
 var TIMEZONE_OFFSET_SIGN_GROUP = 1;
 var TIMEZONE_OFFSET_HOUR_OFFSET_GROUP = 2;
@@ -9575,7 +9575,7 @@ var ExtractTimezoneOffsetRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/OverlapRemovalRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/OverlapRemovalRefiner.js
 var OverlapRemovalRefiner = class {
   refine(context, results) {
     if (results.length < 2) {
@@ -9611,7 +9611,7 @@ var OverlapRemovalRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/calculation/weekdays.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/calculation/weekdays.js
 function createParsingComponentsAtWeekday(reference, weekday, modifier) {
   const refDate = reference.getDateWithAdjustedTimezone();
   const daysToWeekday = getDaysToWeekday(refDate, weekday, modifier);
@@ -9668,7 +9668,7 @@ function getBackwardDaysToWeekday(refDate, weekday) {
   return backwardCount;
 }
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/ForwardDateRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/ForwardDateRefiner.js
 var ForwardDateRefiner = class {
   refine(context, results) {
     if (!context.option.forwardDate) {
@@ -9727,7 +9727,7 @@ var ForwardDateRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/UnlikelyFormatFilter.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/UnlikelyFormatFilter.js
 var UnlikelyFormatFilter = class extends Filter {
   constructor(strictMode) {
     super();
@@ -9769,7 +9769,7 @@ var UnlikelyFormatFilter = class extends Filter {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/parsers/ISOFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/parsers/ISOFormatParser.js
 var PATTERN9 = new RegExp("([0-9]{4})\\-([0-9]{1,2})\\-([0-9]{1,2})(?:T([0-9]{1,2}):([0-9]{1,2})(?::([0-9]{1,2})(?:\\.(\\d{1,4}))?)?(Z|([+-]\\d{2}):?(\\d{2})?)?)?(?=\\W|$)", "i");
 var YEAR_NUMBER_GROUP2 = 1;
 var MONTH_NUMBER_GROUP2 = 2;
@@ -9822,7 +9822,7 @@ var ISOFormatParser = class extends AbstractParserWithWordBoundaryChecking {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/refiners/MergeWeekdayComponentRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/refiners/MergeWeekdayComponentRefiner.js
 var MergeWeekdayComponentRefiner = class extends MergingRefiner {
   mergeResults(textBetween, currentResult, nextResult) {
     const newResult = nextResult.clone();
@@ -9840,7 +9840,7 @@ var MergeWeekdayComponentRefiner = class extends MergingRefiner {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/configurations.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/configurations.js
 function includeCommonConfiguration(configuration2, strictMode = false) {
   configuration2.parsers.unshift(new ISOFormatParser());
   configuration2.refiners.unshift(new MergeWeekdayComponentRefiner());
@@ -9853,7 +9853,7 @@ function includeCommonConfiguration(configuration2, strictMode = false) {
   return configuration2;
 }
 
-// ../../node_modules/chrono-node/dist/esm/common/casualReferences.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/casualReferences.js
 function now(reference) {
   const targetDate = reference.getDateWithAdjustedTimezone();
   const component = new ParsingComponents(reference, {});
@@ -9950,7 +9950,7 @@ function noon(reference) {
   return component;
 }
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENCasualDateParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENCasualDateParser.js
 var PATTERN10 = /(now|today|tonight|tomorrow|overmorrow|tmr|tmrw|yesterday|last\s*night)(?=\W|$)/i;
 var ENCasualDateParser = class extends AbstractParserWithWordBoundaryChecking {
   innerPattern(context) {
@@ -9998,7 +9998,7 @@ var ENCasualDateParser = class extends AbstractParserWithWordBoundaryChecking {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENCasualTimeParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENCasualTimeParser.js
 var PATTERN11 = /(?:this)?\s{0,3}(morning|afternoon|evening|night|midnight|midday|noon)(?=\W|$)/i;
 var ENCasualTimeParser = class extends AbstractParserWithWordBoundaryChecking {
   innerPattern() {
@@ -10032,7 +10032,7 @@ var ENCasualTimeParser = class extends AbstractParserWithWordBoundaryChecking {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENWeekdayParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENWeekdayParser.js
 var PATTERN12 = new RegExp(`(?:(?:\\,|\\(|\\\uFF08)\\s*)?(?:on\\s*?)?(?:(this|last|past|next)\\s*)?(${matchAnyPattern(WEEKDAY_DICTIONARY)}|weekend|weekday)(?:\\s*(?:\\,|\\)|\\\uFF09))?(?:\\s*(?:of\\s*)?(this|last|past|next)\\s*week)?(?=\\W|$)`, "i");
 var PREFIX_GROUP2 = 1;
 var WEEKDAY_GROUP = 2;
@@ -10077,7 +10077,7 @@ var ENWeekdayParser = class extends AbstractParserWithWordBoundaryChecking {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENRelativeDateFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENRelativeDateFormatParser.js
 var PATTERN13 = new RegExp(`(this|last|past|next|after\\s*this)\\s*(${matchAnyPattern(TIME_UNIT_DICTIONARY)})(?=\\s*)(?=\\W|$)`, "i");
 var MODIFIER_WORD_GROUP = 1;
 var RELATIVE_WORD_GROUP = 2;
@@ -10122,7 +10122,7 @@ var ENRelativeDateFormatParser = class extends AbstractParserWithWordBoundaryChe
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/common/parsers/SlashDateFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/common/parsers/SlashDateFormatParser.js
 var PATTERN14 = new RegExp("([^\\d]|^)([0-3]{0,1}[0-9]{1})[\\/\\.\\-]([0-3]{0,1}[0-9]{1})(?:[\\/\\.\\-]([0-9]{4}|[0-9]{2}))?(\\W|$)", "i");
 var OPENING_GROUP = 1;
 var ENDING_GROUP = 5;
@@ -10190,7 +10190,7 @@ var SlashDateFormatParser = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitCasualRelativeFormatParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENTimeUnitCasualRelativeFormatParser.js
 var PATTERN15 = new RegExp(`(this|last|past|next|after|\\+|-)\\s*(${TIME_UNITS_PATTERN})(?=\\W|$)`, "i");
 var PATTERN_NO_ABBR = new RegExp(`(this|last|past|next|after|\\+|-)\\s*(${TIME_UNITS_NO_ABBR_PATTERN})(?=\\W|$)`, "i");
 var ENTimeUnitCasualRelativeFormatParser = class extends AbstractParserWithWordBoundaryChecking {
@@ -10219,7 +10219,7 @@ var ENTimeUnitCasualRelativeFormatParser = class extends AbstractParserWithWordB
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeRelativeAfterDateRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeRelativeAfterDateRefiner.js
 function IsPositiveFollowingReference(result) {
   return result.text.match(/^[+-]/i) != null;
 }
@@ -10243,7 +10243,7 @@ var ENMergeRelativeAfterDateRefiner = class extends MergingRefiner {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeRelativeFollowByDateRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENMergeRelativeFollowByDateRefiner.js
 function hasImpliedEarlierReferenceDate(result) {
   return result.text.match(/\s+(before|from)$/i) != null;
 }
@@ -10273,7 +10273,7 @@ var ENMergeRelativeFollowByDateRefiner = class extends MergingRefiner {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENExtractYearSuffixRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENExtractYearSuffixRefiner.js
 var YEAR_SUFFIX_PATTERN = new RegExp(`^\\s*(${YEAR_PATTERN})`, "i");
 var YEAR_GROUP7 = 1;
 var ENExtractYearSuffixRefiner = class {
@@ -10304,7 +10304,7 @@ var ENExtractYearSuffixRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENUnlikelyFormatFilter.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENUnlikelyFormatFilter.js
 var ENUnlikelyFormatFilter = class extends Filter {
   constructor() {
     super();
@@ -10336,7 +10336,7 @@ var ENUnlikelyFormatFilter = class extends Filter {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/refiners/ENEndOfPeriodRefiner.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/refiners/ENEndOfPeriodRefiner.js
 var PREFIX_PATTERN = /\b(?:last\s+day|end)\s+of\s+(?:the\s+)?$/i;
 var RELATIVE_PERIOD_PATTERN = /^(this|last|past|next)\s*(week|month|year)$/i;
 var RELATIVE_YEAR_SUFFIX_PATTERN = /^\s+(this|last|past|next)\s+year(?=\W|$)/i;
@@ -10410,7 +10410,7 @@ var ENEndOfPeriodRefiner = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/parsers/ENEndOfCurrentMonthParser.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/parsers/ENEndOfCurrentMonthParser.js
 var PATTERN16 = /(?:last\s+day|end)\s+of\s+(?:the\s+)?month(?=\W|$)/i;
 var ENEndOfCurrentMonthParser = class extends AbstractParserWithWordBoundaryChecking {
   innerPattern() {
@@ -10430,7 +10430,7 @@ var ENEndOfCurrentMonthParser = class extends AbstractParserWithWordBoundaryChec
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/configuration.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/configuration.js
 var ENDefaultConfiguration = class {
   createCasualConfiguration(littleEndian = false) {
     const option = this.createConfiguration(false, littleEndian);
@@ -10471,7 +10471,7 @@ var ENDefaultConfiguration = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/chrono.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/chrono.js
 var Chrono = class _Chrono {
   constructor(configuration2) {
     __publicField(this, "parsers");
@@ -10575,7 +10575,7 @@ var ParsingContext = class {
   }
 };
 
-// ../../node_modules/chrono-node/dist/esm/locales/en/index.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/locales/en/index.js
 var configuration = new ENDefaultConfiguration();
 var casual = new Chrono(configuration.createCasualConfiguration(false));
 var strict = new Chrono(configuration.createConfiguration(true, false));
@@ -10587,7 +10587,7 @@ function parseDate(text, ref, option) {
   return casual.parseDate(text, ref, option);
 }
 
-// ../../node_modules/chrono-node/dist/esm/index.js
+// ../../../../../../../Projects/obsidian-notion-style/node_modules/chrono-node/dist/esm/index.js
 var casual2 = casual;
 function parse2(text, ref, option) {
   return casual2.parse(text, ref, option);
@@ -10913,6 +10913,7 @@ var BLOCK_ID = /\s\^[A-Za-z0-9-]+\s*$/;
 var REPEAT = /\s(every\s+(?:(?:other|second|third|fourth|\d+(?:st|nd|rd|th)?)\s+)?(?:day|week|month|year|sunday|monday|tuesday|wednesday|thursday|friday|saturday)s?)\s*$/i;
 var COMPLETED = /(?:^|\s)(?:✓([^\s✓][^✓]*?)|✅\s*(\d{4}-\d{2}-\d{2}))\s*$/;
 var REPEAT_RULE = /^every (?:(other|second|third|fourth|\d+(?:st|nd|rd|th)?) )?(day|week|month|year|sunday|monday|tuesday|wednesday|thursday|friday|saturday)s?$/;
+var FOLLOW_UP = /(?:^|\s)∞\s*$/u;
 function parseRepeatRule(value) {
   var _a;
   const rule = value.trim().toLowerCase().replace(/\s+/g, " ");
@@ -11081,6 +11082,12 @@ function parseLine(line, reference, dateFormat, naturalDates, tokenRanges, fallb
         consumed.add("duration");
         changed = true;
       }
+    } else if (!consumed.has("followUp") && (match = FOLLOW_UP.exec(remainder))) {
+      metadata.followUp = true;
+      recordToken("followUp", match);
+      remainder = remainder.slice(0, match.index).trimEnd();
+      consumed.add("followUp");
+      changed = true;
     } else if ((match = REPEAT.exec(remainder)) && (text = parseRepeatRule(match[1]))) {
       if (!repeatRuleList((_c = metadata.repeat) != null ? _c : "").includes(text)) metadata.repeat = metadata.repeat ? `${text} ${metadata.repeat}` : text;
       recordToken("repeat", match);
@@ -11179,6 +11186,7 @@ function serializeTask(draft, dateFormat, linkDates = true) {
     draft.durationMinutes ? formatDuration(draft.durationMinutes) : "",
     draft.deadline ? `{${dateText3(draft.deadline)}${draft.deadlineTime ? ` ${draft.deadlineTime}` : ""}}` : "",
     (_a = draft.repeat) != null ? _a : "",
+    draft.followUp ? "\u221E" : "",
     draft.priority ? `p${draft.priority}` : "",
     formatTags(draft.tags),
     draft.reminder ? "\u23F0{" + draft.reminder + "}" : "",
@@ -11187,7 +11195,7 @@ function serializeTask(draft, dateFormat, linkDates = true) {
   const metadataGap = metadata.length ? " " : "";
   return `${indent}- [${STATUS_CHARS[draftStatus(draft)]}] ${title}${metadataGap}${metadata.join(" ")}`;
 }
-var CANONICAL_ORDER = ["scheduledDate", "durationMinutes", "deadline", "repeat", "priority", "tags", "reminder", "completedDate", "destination"];
+var CANONICAL_ORDER = ["scheduledDate", "durationMinutes", "deadline", "repeat", "followUp", "priority", "tags", "reminder", "completedDate", "destination"];
 function moveDateMetadata(before, after) {
   if (!before.reminder || before.reminder !== after.reminder) return after;
   let spec = before.reminder;
@@ -11237,6 +11245,7 @@ function rewriteTaskLine(raw, draft, dateFormat, linkDates = true, reference = /
     reminder: !("reminder" in draft) || ((_g = parsed.reminder) != null ? _g : "") === ((_h = draft.reminder) != null ? _h : "") ? void 0 : draft.reminder ? "\u23F0{" + draft.reminder + "}" : "",
     scheduledDate: parsed.scheduledDate === draft.scheduledDate && ((_i = parsed.scheduledTime) != null ? _i : "") === scheduledTime ? void 0 : draft.scheduledDate ? `${dateText3(draft.scheduledDate)}${scheduledTime ? ` ${scheduledTime}` : ""}` : "",
     repeat: ((_j = parsed.repeat) != null ? _j : "") === ((_k = draft.repeat) != null ? _k : "") ? void 0 : (_l = draft.repeat) != null ? _l : "",
+    followUp: Boolean(parsed.followUp) === Boolean(draft.followUp) ? void 0 : draft.followUp ? "\u221E" : "",
     durationMinutes: ((_m = parsed.durationMinutes) != null ? _m : 0) === ((_n = draft.durationMinutes) != null ? _n : 0) ? void 0 : draft.durationMinutes ? formatDuration(draft.durationMinutes) : "",
     deadline: parsed.deadline === draft.deadline && ((_o = parsed.deadlineTime) != null ? _o : "") === deadlineTime ? void 0 : draft.deadline ? `{${dateText3(draft.deadline)}${deadlineTime ? ` ${deadlineTime}` : ""}}` : "",
     priority: ((_p = parsed.priority) != null ? _p : 0) === ((_q = draft.priority) != null ? _q : 0) ? void 0 : draft.priority ? `p${draft.priority}` : "",
@@ -11709,6 +11718,10 @@ var REPEAT_INPUT = {
     return rule ? { value: rule, label: repeatLabel(rule), icon: "repeat" } : void 0;
   }
 };
+var FOLLOW_UP_CHOICES = [
+  { value: "on", label: "\u5F00\u542F\u6301\u7EED\u8DDF\u8FDB", icon: "infinity", detail: "\u6BCF\u4E2A\u8DDF\u8FDB\u8282\u70B9\u51FA\u73B0\uFF0C\u52FE\u9009\u540E\u987A\u5EF6\u4E0B\u4E00\u8282\u70B9" },
+  { value: "off", label: "\u5173\u95ED\u6301\u7EED\u8DDF\u8FDB", separated: true }
+];
 
 // src/tasks/task-page-properties.ts
 var import_obsidian19 = require("obsidian");
@@ -12045,6 +12058,12 @@ function renderTaskDetails(primary, metadata, task, options) {
     const icon = repeat.createSpan({ cls: "tm-task-detail-icon", attr: { "aria-hidden": "true" } });
     (0, import_obsidian14.setIcon)(icon, "repeat");
     editable(repeat, `Edit repeat: ${label}`, "repeat", () => options.edit("repeat"));
+  }
+  if (task.followUp) {
+    const followUp = primary.createSpan({ cls: "tm-task-followup", attr: { title: "\u6301\u7EED\u8DDF\u8FDB\uFF1A\u672A\u52FE\u9009\u81EA\u52A8\u987A\u5EF6\u5230\u4E0B\u4E00\u8282\u70B9" } });
+    const icon = followUp.createSpan({ cls: "tm-task-detail-icon", attr: { "aria-hidden": "true" } });
+    (0, import_obsidian14.setIcon)(icon, "infinity");
+    editable(followUp, "Edit follow-up", "followUp", () => options.edit("followUp"));
   }
   if ((_d = task.description) == null ? void 0 : _d.trim()) {
     const notes = primary.createSpan({ cls: "tm-task-notes-mark", attr: { role: "img", "aria-label": "Has notes", title: "Notes" } });
@@ -12529,6 +12548,7 @@ var TaskPropertyEditors = class {
     if (this.date(tasks, property, anchor)) return true;
     if (property === "tags") this.tags(tasks, anchor);
     else if (property === "repeat") this.repeat(tasks, anchor);
+    else if (property === "followUp") this.followUp(tasks, anchor);
     else return false;
     return true;
   }
@@ -12678,6 +12698,25 @@ var TaskPropertyEditors = class {
       }
     });
   }
+  /** Ongoing follow-up on or off; turning it on gives each task its daily cadence, today and the 09:00 reminder on save. */
+  followUp(tasks, anchor, beside = false, done) {
+    const first = tasks[0];
+    if (!first) return;
+    const shared = tasks.every((task) => Boolean(task.followUp) === Boolean(first.followUp)) ? first.followUp ? "on" : "off" : void 0;
+    openChoicePopover({
+      anchor,
+      beside,
+      label: "\u6301\u7EED\u8DDF\u8FDB",
+      choices: FOLLOW_UP_CHOICES,
+      selected: shared,
+      choose: (value) => {
+        done == null ? void 0 : done();
+        const followUp = value === "on";
+        const changed = tasks.filter((task) => Boolean(task.followUp) !== followUp);
+        if (changed.length) void this.host.updateTasks(changed, { followUp });
+      }
+    });
+  }
   status(task, tasks, anchor, done, beside = true) {
     const current2 = tasks.every((item) => item.status === tasks[0].status) ? tasks[0].status : void 0;
     openChoicePopover({
@@ -12714,7 +12753,8 @@ var fields = (task) => {
     ["priority", "\u4F18\u5148\u7EA7", "signal", task.priority ? "P" + task.priority : ""],
     ["project", "\u6240\u5C5E\u9879\u76EE", "folder", task.path.split("/").pop().replace(/\.md$/i, "")],
     ["tags", "\u4EFB\u52A1\u6807\u7B7E", "tags", ((_a = task.tags) != null ? _a : []).map((tag) => "#" + tag).join("  ")],
-    ["repeat", "\u91CD\u590D", "repeat", (_b = task.repeat) != null ? _b : ""]
+    ["repeat", "\u91CD\u590D", "repeat", (_b = task.repeat) != null ? _b : ""],
+    ["followUp", "\u6301\u7EED\u8DDF\u8FDB", "infinity", task.followUp ? "\u5F00\u542F" : "\u5173\u95ED"]
   ];
 };
 var TaskPageProperties = class extends import_obsidian19.Component {
@@ -14234,7 +14274,8 @@ function taskSection(content, status) {
   const sections = scanSections(content, 1);
   return names[status].find((name) => sections.some((section) => section.name === name));
 }
-function blankPageTask(source, status, occupied, completionDates) {
+function blankPageTask(source, status, occupied, completionDates, preset) {
+  var _a;
   const folder = source.slice(0, source.lastIndexOf("/") + 1);
   if (/[\[\]|#^]/.test(folder)) throw new Error("\u4EFB\u52A1\u6E90\u76EE\u5F55\u5305\u542B\u53CC\u94FE\u4E0D\u652F\u6301\u7684\u5B57\u7B26\u3002");
   const base = folder + "\u672A\u547D\u540D\u4EFB\u52A1";
@@ -14246,9 +14287,17 @@ function blankPageTask(source, status, occupied, completionDates) {
     indent: 0,
     status,
     completed: isClosedStatus(status),
-    tags: [SOURCE_TAG],
+    tags: Array.from(/* @__PURE__ */ new Set([...(_a = preset == null ? void 0 : preset.tags) != null ? _a : [], SOURCE_TAG])),
     completedDate: completionDates && status === "done" ? todayIso() : void 0
   };
+  if ((preset == null ? void 0 : preset.scheduledDate) !== void 0) draft.scheduledDate = preset.scheduledDate;
+  if ((preset == null ? void 0 : preset.scheduledTime) !== void 0) draft.scheduledTime = preset.scheduledTime;
+  if ((preset == null ? void 0 : preset.deadline) !== void 0) draft.deadline = preset.deadline;
+  if ((preset == null ? void 0 : preset.deadlineTime) !== void 0) draft.deadlineTime = preset.deadlineTime;
+  if ((preset == null ? void 0 : preset.durationMinutes) !== void 0) draft.durationMinutes = preset.durationMinutes;
+  if ((preset == null ? void 0 : preset.priority) !== void 0) draft.priority = preset.priority;
+  if ((preset == null ? void 0 : preset.repeat) !== void 0) draft.repeat = preset.repeat;
+  if ((preset == null ? void 0 : preset.followUp) !== void 0) draft.followUp = preset.followUp;
   return { path: path2, draft };
 }
 
@@ -14335,6 +14384,10 @@ function renderThingsTaskDetails(parts, task, options) {
     );
     if (dated) editScheduled(when);
     else editable(when, `Edit ${hasTime ? "scheduled date and time" : "duration"}: ${time}`, "time", () => options.edit(hasTime ? "scheduledDate" : "durationMinutes"));
+  }
+  if (task.followUp) {
+    const followUp = dateText(trailing, "tm-things-followup", "\u6301\u7EED\u8DDF\u8FDB", "\u6301\u7EED\u8DDF\u8FDB", "infinity");
+    editable(followUp, "Edit follow-up", "followUp", () => options.edit("followUp"));
   }
   const due = task.deadline && showDate("deadline") ? thingsDeadlineLabel(task.deadline, now2) : "";
   const dueTime = task.deadlineTime && show("deadlineTime") ? taskTimeLabel(task.deadlineTime) : "";
@@ -14559,6 +14612,7 @@ function draftFromTask(task) {
     deadlineTime: task.deadlineTime,
     reminder: task.reminder,
     repeat: task.repeat,
+    followUp: task.followUp,
     completedDate: task.completedDate,
     durationMinutes: task.durationMinutes,
     priority: task.priority,
@@ -14569,7 +14623,7 @@ function draftFromTask(task) {
     indent: task.indent
   };
 }
-var TYPED = ["scheduledDate", "scheduledTime", "deadline", "deadlineTime", "repeat", "durationMinutes", "priority", "reminder"];
+var TYPED = ["scheduledDate", "scheduledTime", "deadline", "deadlineTime", "repeat", "followUp", "durationMinutes", "priority", "reminder"];
 function draftFromTitle(task, text, reference = /* @__PURE__ */ new Date(), dateFormat, move = true) {
   return draftWithTitle(draftFromTask(task), task.title, text, reference, dateFormat, move);
 }
@@ -14802,6 +14856,7 @@ function renderThingsTaskCard(parent, options) {
     });
     if (!shown.priority) add("signal", "Priority", "priority", () => options.edit("priority"));
     if (!shown.repeat) add("repeat", "Repeat", "repeat", () => options.edit("repeat"));
+    if (!shown.followUp) add("infinity", "Follow-up", "followUp", () => options.edit("followUp"));
     if (!shown.deadline) add("flag", "Deadline", "deadline", () => options.edit("deadline"));
     if (!toolbar.childElementCount) toolbar.remove();
     footer = Array.from(card.children).filter((child) => !before.has(child));
@@ -14877,6 +14932,7 @@ function renderThingsCardProperties(parent, task, tags, edit, now2 = /* @__PURE_
   } else if (time) line("clock", time, task.scheduledTime ? "scheduledDate" : "durationMinutes");
   if (task.priority) line("signal", `${PRIORITY_NAMES[task.priority]} priority`, "priority", `P${task.priority}`, `is-p${task.priority}`);
   if (task.repeat) line("repeat", `Repeats ${repeatLabel(task.repeat).toLowerCase()}`, "repeat");
+  if (task.followUp) line("infinity", "\u6301\u7EED\u8DDF\u8FDB", "followUp");
   if (task.deadline) {
     const urgent = !task.completed && (deadlineIsOverdue(task.deadline, task.deadlineTime, now2) || task.deadline === today2);
     const label = "\u622A\u6B62\u65E5\u671F \xB7 " + [task.deadline, task.deadlineTime].filter(Boolean).join(" ");
@@ -15903,6 +15959,46 @@ function updateRecurringLogDates(content, sourceFormats, targetFormat, linkDates
   return lines.join("");
 }
 
+// src/tasks/follow-up.ts
+var DEFAULT_FOLLOW_UP_REPEAT = "every day";
+var DEFAULT_FOLLOW_UP_REMINDER = "s:-0d@09:00";
+function catchUpFollowUp(task, today2 = todayIso()) {
+  if (!task.followUp || !task.repeat || !task.scheduledDate || task.scheduledDate >= today2) return void 0;
+  const repeat = task.repeat;
+  let scheduledDate = task.scheduledDate;
+  let deadline = task.deadline;
+  for (let step = 0; scheduledDate < today2 && step < 1e5; step++) {
+    const next = advanceInlineRepeat({ repeat, scheduledDate, deadline }, today2);
+    if (!next.scheduledDate || next.scheduledDate <= scheduledDate) break;
+    scheduledDate = next.scheduledDate;
+    deadline = next.deadline;
+  }
+  if (scheduledDate === task.scheduledDate) return void 0;
+  return { scheduledDate, deadline };
+}
+function advanceFollowUp(task, today2 = todayIso()) {
+  if (!task.repeat) throw new Error("Follow-up task needs a repeat rule.");
+  const caught = catchUpFollowUp(task, today2);
+  const current2 = caught ? { ...task, ...caught } : task;
+  return advanceInlineRepeat({ ...current2, repeat: task.repeat }, today2);
+}
+function normalizeFollowUpDraft(draft, existing, today2 = todayIso(), options = {}) {
+  var _a;
+  if (!draft.followUp) return draft;
+  if (!draft.repeat && (existing == null ? void 0 : existing.followUp) && !options.repair) return { ...draft, followUp: void 0 };
+  const repeat = (_a = draft.repeat) != null ? _a : DEFAULT_FOLLOW_UP_REPEAT;
+  let next = { ...draft, repeat, ...draft.scheduledDate ? {} : { scheduledDate: today2 } };
+  if (!next.reminder) next.reminder = DEFAULT_FOLLOW_UP_REMINDER;
+  if (isClosedStatus(draftStatus(next))) next = { ...next, status: "todo", completed: false };
+  if (next.completed || next.completedDate) next = { ...next, completed: false, completedDate: void 0 };
+  const caught = next.scheduledDate ? catchUpFollowUp({ followUp: true, repeat, scheduledDate: next.scheduledDate, deadline: next.deadline }, today2) : void 0;
+  if (caught) {
+    const deadlineChanged = existing ? next.deadline !== existing.deadline : false;
+    next = { ...next, scheduledDate: caught.scheduledDate, ...deadlineChanged ? {} : { deadline: caught.deadline } };
+  }
+  return next;
+}
+
 // src/tasks/task-date-update.ts
 function updateTaskDateTokens(content, sourceFormats, targetFormat, linkDates) {
   const lines = content.split(/(\r?\n)/);
@@ -16172,7 +16268,7 @@ var TaskStore = class {
   }
   toggle(task, completed) {
     return this.run(`${completed ? "Completed" : "Reopened"} ${taskName(task.title)}`, async () => {
-      if (completed && (recurringFile(this.app, task) || task.repeat)) {
+      if (completed && (recurringFile(this.app, task) || task.repeat || task.followUp)) {
         await this.resolveRecurringNow(task, "COMPLETED");
         return;
       }
@@ -16190,12 +16286,22 @@ var TaskStore = class {
     return this.run(`${verb} ${taskName(task.title)}`, () => this.resolveRecurringNow(task, outcome));
   }
   async resolveRecurringNow(task, outcome) {
+    var _a;
     const recurring = recurringFile(this.app, task);
     if (!recurring) {
-      if (!task.repeat) throw new Error("Task does not repeat.");
+      const repeat = (_a = task.repeat) != null ? _a : task.followUp ? DEFAULT_FOLLOW_UP_REPEAT : void 0;
+      if (!repeat) throw new Error("Task does not repeat.");
       if (task.completed) throw new Error("Select an open repeating task.");
       const file = this.requireFile(task.path);
-      const draft = { ...draftForGroup(task), ...advanceInlineRepeat(task), status: "todo", completed: false };
+      const base = { ...task, repeat };
+      const advanced = task.followUp ? advanceFollowUp(base) : advanceInlineRepeat(base);
+      const draft = {
+        ...draftForGroup(task),
+        ...task.followUp ? { followUp: true, repeat, completedDate: void 0 } : {},
+        ...advanced,
+        status: "todo",
+        completed: false
+      };
       await this.process(file, (content) => updateTaskInContent(content, task, draft, this.getDateFormat(), this.getLinkDates(), this.getSectionHeadingLevel()));
       return [file.path];
     }
@@ -16251,22 +16357,25 @@ var TaskStore = class {
     });
   }
   /** Record the linked page and its row together. A changed page is never removed on failure or undo. */
-  createPageTask(source, status) {
+  createPageTask(source, status, preset) {
     const sourcePath = source.path;
     return this.run("\u65B0\u5EFA\u4EFB\u52A1", async () => {
-      var _a;
+      var _a, _b;
       const vault = this.app.vault;
       const current2 = () => vault.getAbstractFileByPath(sourcePath) === source && source.path === sourcePath;
       if (!current2()) throw new Error("\u4EFB\u52A1\u6E90\u5DF2\u79FB\u52A8\uFF0C\u8BF7\u91CD\u65B0\u6253\u5F00\u65B0\u5EFA\u4EFB\u52A1\u3002");
       const occupied = new Set(vault.getAllLoadedFiles().map((file) => file.path.toLowerCase()));
-      const { path: path2, draft } = blankPageTask(sourcePath, status, occupied, this.getCompletionDates());
+      const blank = blankPageTask(sourcePath, status, occupied, this.getCompletionDates(), preset);
+      const path2 = blank.path;
+      const draft = normalizeFollowUpDraft(blank.draft, void 0, todayIso());
+      const targetStatus = (_a = draft.status) != null ? _a : status;
       const before = await vault.read(source);
       const format2 = this.getDateFormat();
       const lines = newTaskLines(draft, format2, this.getLinkDates());
-      const after = insertIntoDestination(before, lines, taskSection(before, status), this.getNewTaskPosition(), 1);
+      const after = insertIntoDestination(before, lines, taskSection(before, targetStatus), this.getNewTaskPosition(), 1);
       const line = insertedTaskLine(before, after);
       const task = scanTasks(sourcePath, after, /* @__PURE__ */ new Date(), format2, this.getSectionHeadingLevel()).find((t) => t.line === line);
-      if (!task || task.title !== draft.title || task.status !== status || !((_a = task.tags) == null ? void 0 : _a.includes(SOURCE_TAG)))
+      if (!task || task.title !== draft.title || task.status !== targetStatus || !((_b = task.tags) == null ? void 0 : _b.includes(SOURCE_TAG)))
         throw new Error("\u65E0\u6CD5\u5728\u4EFB\u52A1\u6E90\u4E2D\u521B\u5EFA\u6709\u6548\u4EFB\u52A1\u3002");
       const page = await vault.create(path2, "");
       try {
@@ -16292,6 +16401,7 @@ var TaskStore = class {
   /** Writes a new task; resolves to the line it landed on in its note. */
   create(draft) {
     return this.run(`Added ${taskName(draft.title)}`, async () => {
+      draft = normalizeFollowUpDraft(draft, void 0, todayIso());
       const { path: path2, heading } = splitDestination(draft.destination);
       const file = heading ? this.requireFile(path2) : await this.ensureFile(path2);
       let line = -1;
@@ -16326,7 +16436,7 @@ var TaskStore = class {
   update(task, draft) {
     return this.run(`Edited ${taskName(task.title)}`, async () => {
       var _a;
-      if (draft.description !== void 0 && draft.description !== ((_a = task.description) != null ? _a : "") || isMove(task, draft) || this.completesRecurring(task, draft) || this.places(task, draft)) {
+      if (draft.description !== void 0 && draft.description !== ((_a = task.description) != null ? _a : "") || isMove(task, draft) || this.completesRecurring(task, draft) || this.places(task, draft) || task.followUp || draft.followUp) {
         await this.bulkChangeNow([task], () => draft);
         return;
       }
@@ -16399,6 +16509,20 @@ var TaskStore = class {
       {},
       `Marked ${tasksName(tasks)} as ${STATUS_LABELS[status].toLowerCase()}`
     );
+  }
+  /**
+   * Bring ongoing follow-up tasks up to date without recording undo history: overdue nodes move to the first
+   * node on or after `today` (skipping every missed node), and missing cadence, dates or reminders take their
+   * defaults (an explicit `⏰{off}` reminder stays off).
+   */
+  catchUpFollowUps(tasks, today2 = todayIso()) {
+    const result = this.queue.then(async () => {
+      const stale = tasks.filter((task) => task.followUp && !task.completed && (!task.repeat || !task.scheduledDate || !task.reminder || task.scheduledDate < today2));
+      if (!stale.length) return [];
+      return this.bulkChangeNow(stale, (task) => ({ ...draftForGroup(task), followUp: true }), {}, true, today2);
+    });
+    this.queue = result.catch(() => void 0);
+    return result;
   }
   bulkDelete(tasks) {
     return this.bulkChange(tasks, () => void 0, { delete: true }, `Deleted ${tasksName(tasks)}`);
@@ -16540,7 +16664,7 @@ var TaskStore = class {
   bulkChange(tasks, draft, options = {}, label = `Updated ${tasksName(tasks)}`) {
     return this.run(label, () => this.bulkChangeNow(tasks, draft, options));
   }
-  async bulkChangeNow(tasks, draft, options = {}) {
+  async bulkChangeNow(tasks, draft, options = {}, repairFollowUp = false, today2 = todayIso()) {
     var _a;
     const changes = tasks.map((task) => ({ task, draft: draft(task) }));
     const files = /* @__PURE__ */ new Map();
@@ -16562,11 +16686,12 @@ var TaskStore = class {
       const original2 = change.task;
       const draft2 = change.draft;
       if (file === true) {
-        const next = advanceInlineRepeat({ ...original2, repeat: draft2.repeat });
+        const next = draft2.followUp && draft2.repeat ? advanceFollowUp({ followUp: true, repeat: draft2.repeat, scheduledDate: original2.scheduledDate, deadline: original2.deadline }, today2) : advanceInlineRepeat({ ...original2, repeat: draft2.repeat });
         change.draft = {
           ...draft2,
           status: "todo",
           completed: false,
+          ...draft2.followUp ? { completedDate: void 0 } : {},
           scheduledDate: draft2.scheduledDate === original2.scheduledDate ? next.scheduledDate : draft2.scheduledDate,
           deadline: draft2.deadline === original2.deadline ? next.deadline : draft2.deadline
         };
@@ -16584,6 +16709,7 @@ var TaskStore = class {
         deadline: change.draft.deadline === original2.deadline ? advanced.task.deadline : change.draft.deadline
       };
     }
+    for (const change of changes) if (change.draft) change.draft = normalizeFollowUpDraft(change.draft, change.task, today2, { repair: repairFollowUp });
     for (const change of changes) if (change.draft) change.draft = this.stampCompletion(change.task, change.draft);
     const planned = planBulkTasks(contents, changes, { ...options, dateFormat: this.getDateFormat(), position: this.getNewTaskPosition(), linkDates: this.getLinkDates(), sectionHeadingLevel: this.getSectionHeadingLevel(), completed: this.getPlacement() });
     const after = /* @__PURE__ */ new Map();
@@ -19625,6 +19751,14 @@ var TaskMainView = class extends import_obsidian38.ItemView {
   get isAllTasksList() {
     return this.layout === "list" && this.optionsKey === "all";
   }
+  /** Today and Upcoming lists share the All Tasks row features without changing their default grouping. */
+  get isTodayUpcomingList() {
+    return this.layout === "list" && (this.optionsKey === "today" || this.optionsKey === "upcoming");
+  }
+  /** List views that show priority and date marks, task page links and the reminder bell. */
+  get isAllTasksRowList() {
+    return this.isAllTasksList || this.isTodayUpcomingList;
+  }
   get effectiveGrouping() {
     return this.isAllTasksList && this.grouping === "default" ? "status" : this.grouping;
   }
@@ -19843,7 +19977,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
       return (_a = this.taskPage) == null ? void 0 : _a.sync();
     }));
     this.registerInterval(window.setInterval(() => {
-      if (!this.isAllTasksList || !this.taskResults) return;
+      if (!this.isAllTasksRowList || !this.taskResults) return;
       const now2 = /* @__PURE__ */ new Date();
       for (const mark of this.taskResults.querySelectorAll(".op-task-marks [data-due-time]")) {
         if (deadlineIsOverdue(todayIso(now2), mark.dataset.dueTime, now2) !== mark.hasClass("is-overdue")) {
@@ -20430,7 +20564,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
    * them around, No priority staying last.
    */
   valueColumns(tasks, grouping) {
-    if (grouping === "status" && this.isAllTasksList) {
+    if (grouping === "status" && this.isAllTasksRowList) {
       return allTasksStatusGroups(tasks);
     }
     const columns = kanbanColumns(tasks, grouping);
@@ -20558,13 +20692,14 @@ var TaskMainView = class extends import_obsidian38.ItemView {
    * when added from the group's heading (`preset`). In the Things style a list or board opens it as a blank card
    * in place, in its group or column, as Things does; otherwise the task editor opens.
    */
-  newTask(preset) {
+  newTask(preset, structural = false) {
     var _a;
     if (this.isProjectsView) {
       this.plugin.openProjectCreator();
       return;
     }
-    if (this.isAllTasksList && (this.effectiveGrouping === "status" || this.effectiveGrouping === "none")) {
+    const pageGroups = this.isAllTasksList ? this.effectiveGrouping === "status" || this.effectiveGrouping === "none" : this.isTodayUpcomingList && !structural && this.effectiveGrouping !== "source" && this.effectiveGrouping !== "section";
+    if (pageGroups) {
       const sources = this.app.vault.getMarkdownFiles().filter((file) => file.basename === SOURCE_NAME);
       const filtered = this.propertyFilters.some((f) => f.property === "tags" && f.operator === "is" && f.values.includes(SOURCE_TAG));
       if (sources.length > 1 || !sources.length && filtered) {
@@ -20572,7 +20707,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
         return;
       }
       if (sources.length === 1) {
-        void this.createBlankPage(sources[0], (_a = preset == null ? void 0 : preset.status) != null ? _a : "todo");
+        void this.createBlankPage(sources[0], (_a = preset == null ? void 0 : preset.status) != null ? _a : "todo", this.pageTaskPreset(preset));
         return;
       }
     }
@@ -20581,17 +20716,43 @@ var TaskMainView = class extends import_obsidian38.ItemView {
     if (this.plugin.settings.style === "things" && list) void this.startNewTask(state);
     else this.plugin.openEditor(state);
   }
-  async createBlankPage(source, status) {
+  /** Starting properties for a new page task: Today and Upcoming keep their date presets, as their task editor does. */
+  pageTaskPreset(preset) {
+    const defaults2 = {};
+    if (this.state.mode === "today") defaults2.scheduledDate = todayIso();
+    else if (this.state.mode === "upcoming") defaults2.scheduledDate = tomorrowIso();
+    return { ...defaults2, ...preset };
+  }
+  /** A new task appears under its status group in All Tasks, and under its date or status group in Today and Upcoming. */
+  unfoldGroupFor(task) {
+    const titles = /* @__PURE__ */ new Set();
+    if (this.effectiveGrouping === "status" || this.effectiveGrouping === "none") {
+      if (this.isAllTasksRowList) {
+        const group = allTasksStatusGroups([task]).find((column) => column.tasks.length);
+        if (group) titles.add(group.title);
+      } else titles.add(STATUS_LABELS[task.status]);
+    }
+    const date = actionDate(task);
+    for (const value of [date, task.scheduledDate, task.deadline]) {
+      if (value) titles.add(formatDate(value, this.plugin.dateFormat()));
+    }
+    if (this.defaults.mode === "today") {
+      const today2 = todayIso();
+      if (date === today2) titles.add("Today");
+      else if (date && date < today2) titles.add("Overdue");
+    }
+    for (const title of titles) this.folded.delete("group:" + title);
+  }
+  async createBlankPage(source, status, preset) {
     var _a;
     if (this.creatingPage) return;
     this.creatingPage = true;
     try {
-      const { task, page } = await this.plugin.store.createPageTask(source, status);
+      const { task, page } = await this.plugin.store.createPageTask(source, status, preset);
       try {
         await this.plugin.index.refreshPath(source.path);
         if (this.closed) return;
-        const group = allTasksStatusGroups([task]).find((column) => column.tasks.length);
-        if (group) this.folded.delete("group:" + group.title);
+        this.unfoldGroupFor(task);
         this.scheduleRender();
         if (!this.plugin.index.query(this.baseQuery()).some((t) => t.path === source.path && t.title === task.title))
           new import_obsidian38.Notice("\u4EFB\u52A1\u5DF2\u521B\u5EFA\uFF0C\u5F53\u524D\u7B5B\u9009\u6761\u4EF6\u9690\u85CF\u4E86\u8FD9\u6761\u4EFB\u52A1\u3002");
@@ -21171,7 +21332,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
   }
   renderGroupAddButton(parent, title, target) {
     if (this.isProjectsView) return;
-    const label = this.isAllTasksList ? "\u5728\u300C" + title + "\u300D\u65B0\u5EFA\u4EFB\u52A1" : "Add task to " + title;
+    const label = this.isAllTasksRowList ? "\u5728\u300C" + title + "\u300D\u65B0\u5EFA\u4EFB\u52A1" : "Add task to " + title;
     const add = parent.createEl("button", { cls: "clickable-icon tm-group-add-task", attr: {
       type: "button",
       "aria-label": label,
@@ -21187,7 +21348,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
   addToGroup(target) {
     var _a;
     const blank = { id: "", path: (_a = this.taskSourcePath) != null ? _a : this.plugin.settings.inboxPath, title: "", status: "todo", completed: false, line: 0, endLine: 0, raw: "", indent: 0, childIds: [] };
-    this.newTask(draftForGroup(blank, target));
+    this.newTask(draftForGroup(blank, target), target ? isStructuralGroup(target) : false);
   }
   renderSection(container, title, tasks, variant, target) {
     var _a;
@@ -21410,7 +21571,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
   }
   /**
    * The right-click menu, for the selection when the task is selected: complete, dates and priority at once,
-   * project, deadline, tags, repeat and status in popovers beside it, duplicate and delete.
+   * project, deadline, tags, repeat, follow-up and status in popovers beside it, duplicate and delete.
    */
   openTaskMenu(task, row, at2) {
     const tasks = this.selection.has(task) ? this.getSelectedTasks() : [task];
@@ -21435,6 +21596,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
         { label: "Deadline", icon: "flag", key: "D", open: (anchor) => void this.editors.date(tasks, "deadline", anchor, true, () => menu.close()) },
         { label: "Tags", icon: "tag", key: "t", open: (anchor) => this.editors.tags(tasks, anchor, true) },
         { label: "Repeat", icon: "repeat", key: "r", open: (anchor) => this.editors.repeat(tasks, anchor, true, () => menu.close()) },
+        { label: "Follow-up", icon: "infinity", key: "f", open: (anchor) => this.editors.followUp(tasks, anchor, true, () => menu.close()) },
         { label: "Status", icon: "circle-dot", key: "s", open: (anchor) => this.editors.status(task, tasks, anchor, () => menu.close()) }
       ],
       duplicate: () => void this.commit(() => this.plugin.store.duplicate(tasks), "Could not duplicate the task."),
@@ -21736,7 +21898,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
   }
   /**
    * What a letter does to the selected tasks, popovers opening below the row: E actions, M move, Shift+T today, D date,
-   * Shift+D deadline, P priority, T tags, G project, R repeat, S status, C complete (or reopen).
+   * Shift+D deadline, P priority, T tags, G project, R repeat, F follow-up, S status, C complete (or reopen).
    */
   rowShortcut(letter, shift) {
     const tasks = (task) => this.selection.has(task) ? this.getSelectedTasks() : [task];
@@ -21753,6 +21915,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
       t: (task, row) => this.editors.tags(tasks(task), row),
       g: (task, row) => this.editors.project(tasks(task), row),
       r: (task, row) => this.editors.repeat(tasks(task), row),
+      f: (task, row) => this.editors.followUp(tasks(task), row),
       s: (task, row) => this.editors.status(task, tasks(task), row, void 0, false),
       c: (task) => {
         const all = tasks(task);
@@ -21902,10 +22065,10 @@ var TaskMainView = class extends import_obsidian38.ItemView {
     else if (lead) {
       renderThingsTaskDetails({ lead, inline: primary, secondary: metadata }, task, { ...details, todayMarker: this.state.mode !== "today", subtaskMark: !this.plugin.settings.showSubtasks, datesBelow: import_obsidian38.Platform.isPhone });
     } else {
-      if (this.isAllTasksList) row.addClass("op-all-task");
-      renderTaskDetails(primary, metadata, task, { ...details, allTasks: this.isAllTasksList });
+      if (this.isAllTasksRowList) row.addClass("op-all-task");
+      renderTaskDetails(primary, metadata, task, { ...details, allTasks: this.isAllTasksRowList });
     }
-    if ((this.isAllTasksList || board || this.layout === "kanban") && !task.completed && task.id !== NEW_TASK_ID) {
+    if ((this.isAllTasksRowList || board || this.layout === "kanban") && !task.completed && task.id !== NEW_TASK_ID) {
       const marks = primary.querySelector(".op-task-marks") || primary.createSpan({ cls: "op-task-marks" });
       const when = (_f = (_e = plusReminder(this.app)) == null ? void 0 : _e.describeReminder) == null ? void 0 : _f.call(_e, task);
       const hint = when ? "\u63D0\u9192\u65F6\u95F4 \xB7 " + when : "\u8BBE\u7F6E\u63D0\u9192\u65F6\u95F4";
@@ -21924,7 +22087,7 @@ var TaskMainView = class extends import_obsidian38.ItemView {
     if (foldable) this.renderRowFold(row, task, "subtasks");
     row.createSpan({ cls: "tm-sr-only tm-selected-marker" });
     this.bindSwipe(row, task);
-    const page = this.state.mode === "all" && this.layout === "list" ? taskPageLink(task.title) : void 0;
+    const page = this.isAllTasksRowList ? taskPageLink(task.title) : void 0;
     if (page) parts.title.title = `\u5728\u53F3\u4FA7\u6253\u5F00\u4EFB\u52A1\u5B50\u9875 \xB7 ${page}`;
     this.bindSelection(row, task, page);
     this.bindRowKeyboard(row, task, target, foldable);
@@ -22541,7 +22704,7 @@ function readNoteDates(text, dateFormat, reference, linkDates) {
   const checkbox = (_b = (_a = /^\s*-\s+\[[ xX/?-]\]\s/.exec(text)) == null ? void 0 : _a[0]) != null ? _b : "";
   const ranges = [];
   parseTaskLine(text, reference, dateFormat, false, ranges);
-  const source = ranges.filter((range) => range.kind === "repeat" || range.kind === "completedDate").reduce((value, range) => value.slice(0, range.from) + blank(value.slice(range.from, range.to)) + value.slice(range.to), text);
+  const source = ranges.filter((range) => range.kind === "repeat" || range.kind === "followUp" || range.kind === "completedDate").reduce((value, range) => value.slice(0, range.from) + blank(value.slice(range.from, range.to)) + value.slice(range.to), text);
   const protectedText = blank(checkbox) + source.slice(checkbox.length).replace(/⏰\{[^{}\n]+\}|[@＠]remind\([^()\n]+\)|[@＠]remind\s+[^\n]+/gi, opaque).replace(/(`+)[\s\S]*?\1|\[[^\]]*\]\([^)]*\)|https?:\/\/\S+|\S+@\S+\.\S+/g, opaque);
   const replacement = (expression) => {
     const dateTime = parseDateTimeExpression(expression.trim(), reference, dateFormat);
@@ -23196,7 +23359,7 @@ var TaskEditorModal = class extends import_obsidian43.Modal {
     else (_a = this.paintProperties) == null ? void 0 : _a.call(this);
   }
   /**
-   * Buttons below the text for the date (with time and duration), deadline, priority, project, tags and repeat.
+   * Buttons below the text for the date (with time and duration), deadline, priority, project, tags, repeat and follow-up.
    * Each shows the task's value (with what the title sets) and opens its popover, whose choice sets the value.
    */
   renderProperties(parent) {
@@ -23254,7 +23417,7 @@ var TaskEditorModal = class extends import_obsidian43.Modal {
       var _a;
       const service = plusReminder(this.app, true);
       const current2 = this.readLine() || {};
-      (_a = service == null ? void 0 : service.openTaskDate) == null ? void 0 : _a.call(service, current2, anchor, "f", (patch) => this.rewrite(Object.keys(patch), patch), { registerDismiss, draft: true, choose: true });
+      (_a = service == null ? void 0 : service.openTaskDate) == null ? void 0 : _a.call(service, current2, anchor, current2.followUp ? "s" : "f", (patch) => this.rewrite(Object.keys(patch), patch), { registerDismiss, draft: true, choose: true });
     }, "\u63D0\u9192\u65F6\u95F4", ["reminder"]);
     const priority = button2("signal", "Priority", (anchor) => {
       var _a, _b;
@@ -23316,9 +23479,28 @@ var TaskEditorModal = class extends import_obsidian43.Modal {
         choices: repeatChoices(current2),
         selected: current2,
         input: REPEAT_INPUT,
-        choose: (value) => this.rewrite(["repeat"], { repeat: value || void 0 })
+        choose: (value) => this.rewrite(["repeat"], value ? { repeat: value } : { repeat: void 0, followUp: void 0 })
       });
     }, "Repeat", ["repeat"]);
+    const followUp = button2("infinity", "\u6301\u7EED\u8DDF\u8FDB", (anchor) => {
+      const line = this.readLine() || {};
+      openChoicePopover({
+        anchor,
+        label: "\u6301\u7EED\u8DDF\u8FDB",
+        choices: FOLLOW_UP_CHOICES,
+        selected: line.followUp ? "on" : "off",
+        choose: (value) => {
+          if (value === "on") {
+            this.rewrite(["followUp"], {
+              followUp: true,
+              repeat: line.repeat || DEFAULT_FOLLOW_UP_REPEAT,
+              scheduledDate: line.scheduledDate || todayIso(),
+              reminder: line.reminder || DEFAULT_FOLLOW_UP_REMINDER
+            });
+          } else this.rewrite(["followUp"], { followUp: void 0 });
+        }
+      });
+    }, "\u6301\u7EED\u8DDF\u8FDB", ["followUp"]);
     const status = button2("circle", "Status", (anchor) => openChoicePopover({
       anchor,
       label: "Status",
@@ -23341,6 +23523,7 @@ var TaskEditorModal = class extends import_obsidian43.Modal {
       project.set(destination && destination.split("#")[0] !== inbox ? destination.replace(/\.md(?=#|$)/i, "").split("/").pop().replace("#", " \u203A ") : void 0);
       tags.set(((_d = line == null ? void 0 : line.tags) == null ? void 0 : _d.length) ? line.tags.join(", ") : void 0);
       repeat.set((line == null ? void 0 : line.repeat) ? repeatLabel(line.repeat) : void 0);
+      followUp.set((line == null ? void 0 : line.followUp) ? "\u6301\u7EED\u8DDF\u8FDB" : void 0);
     };
   }
   serializeDraft(draft) {
@@ -23382,7 +23565,7 @@ var TaskEditorModal = class extends import_obsidian43.Modal {
 var import_obsidian44 = require("obsidian");
 
 // src/tasks/index-cache.ts
-var CACHE_SCHEMA = 6;
+var CACHE_SCHEMA = 7;
 function usesRelativeDates(tasks, dateFormat) {
   const yearlessFormat = dateFormat !== "" && !/[YyGg]/.test(dateFormat);
   const now2 = /* @__PURE__ */ new Date();
@@ -24954,6 +25137,7 @@ var TaskManagerPlugin = class extends import_obsidian48.Plugin {
     super(...arguments);
     this.settings = { ...DEFAULT_SETTINGS2 };
     this.unloaded = false;
+    this.followUpCatchUp = Promise.resolve();
     this.pendingRecurringNotes = /* @__PURE__ */ new Set();
     this.recurringNoteQueue = Promise.resolve();
     this.viewRetargeting = Promise.resolve();
@@ -25131,16 +25315,28 @@ var TaskManagerPlugin = class extends import_obsidian48.Plugin {
     }));
     this.app.workspace.onLayoutReady(() => {
       if (this.unloaded) return;
-      void this.index.initialize().then(() => {
+      void this.index.initialize().then(async () => {
+        if (this.unloaded) return;
+        await this.catchUpFollowUps();
         if (!this.unloaded) this.startTaskMode();
       }).catch((error) => new import_obsidian48.Notice(String(error)));
       let day = todayIso();
       this.registerInterval(window.setInterval(() => {
         if (todayIso() === day) return;
         day = todayIso();
-        void this.index.rescanAll({ force: false }).catch((error) => new import_obsidian48.Notice(String(error)));
+        void this.catchUpFollowUps(day).then(() => this.index.rescanAll({ force: false })).catch((error) => new import_obsidian48.Notice(String(error)));
       }, 6e4));
     });
+  }
+  /** Move overdue follow-up tasks to their next node and refresh the notes they changed. */
+  catchUpFollowUps(today2 = todayIso()) {
+    const run = async () => {
+      if (this.unloaded) return;
+      const paths = await this.store.catchUpFollowUps(this.index.allTasks(), today2);
+      for (const path2 of paths) await this.index.refreshPath(path2);
+    };
+    this.followUpCatchUp = this.followUpCatchUp.then(run, run);
+    return this.followUpCatchUp;
   }
   /** Task mode decides tabs from project and tag membership, so it waits for the full index. */
   startTaskMode() {
@@ -33969,6 +34165,8 @@ button.tm-gantt-handle.is-finish:focus-visible,
 /* A repeat, and notes, show as icons beside the title. */
 .tm-task-primary > .tm-task-repeat { color: var(--text-faint); }
 .tm-task-primary > .tm-task-repeat:hover { color: var(--text-normal); }
+.tm-task-primary > .tm-task-followup { color: var(--color-accent); }
+.tm-task-primary > .tm-task-followup:hover { color: var(--text-normal); }
 .tm-task-notes-mark { display: inline-flex; align-items: center; flex-shrink: 0; color: var(--text-faint); }
 .tm-task-notes-mark svg { width: 0.95em; height: 0.95em; }
 .tm-task-checkbox.is-p1 { --tm-priority-color: var(--text-error); }
@@ -34471,10 +34669,13 @@ body .modal-container .modal.tm-bottom-sheet.is-top::before { top: auto; bottom:
 .tm-task-item.is-swipe-armed::before { opacity: 1; }
 
 /* Repeats and completion dates */
-.tm-task-repeat { display: inline-flex; align-items: center; gap: 4px; color: var(--color-base-60); cursor: pointer; white-space: nowrap; }
+.tm-task-repeat, .tm-task-followup { display: inline-flex; align-items: center; gap: 4px; color: var(--color-base-60); cursor: pointer; white-space: nowrap; }
 .tm-task-repeat:hover { color: var(--text-normal); }
+.tm-task-followup { color: var(--color-accent); }
+.tm-task-followup:hover { color: var(--text-normal); }
+.tm-things-followup { color: var(--color-accent); }
 .tm-task-done { color: var(--text-faint); white-space: nowrap; }
-.tm-main-view .tm-task-item :is(.tm-task-repeat, .tm-task-done), .tm-main-view .tm-task-item .tm-task-repeat > span { font-size: inherit; }
+.tm-main-view .tm-task-item :is(.tm-task-repeat, .tm-task-followup, .tm-task-done), .tm-main-view .tm-task-item .tm-task-repeat > span { font-size: inherit; }
 
 /* Tasks plugin import */
 .tm-import-modal .tm-import-scope { border: 0; padding: 0; margin: 0 0 var(--size-4-3); display: grid; gap: var(--size-2-2); }
@@ -35503,7 +35704,7 @@ button.tm-options-update:disabled { color: var(--text-faint); cursor: default; }
   outline: 1px solid currentColor;
   outline-offset: 1px;
 }
-.op-all-task .tm-task-primary > :is(.tm-task-repeat, .tm-task-notes-mark, .tm-task-recurring) { margin-block-start: 4px; }
+.op-all-task .tm-task-primary > :is(.tm-task-repeat, .tm-task-followup, .tm-task-notes-mark, .tm-task-recurring) { margin-block-start: 4px; }
 .op-all-task .tm-task-schedule.op-today { color: var(--op-plan); font-weight: 550; }
 .op-all-task .tm-task-schedule .tm-task-detail-icon { margin-inline-end: 4px; }
 .op-all-task .tm-task-schedule .is-overdue { color: var(--text-muted); }
@@ -38113,7 +38314,8 @@ var TaskModule = class extends TaskManagerPlugin {
     const parsed = this.readTaskDates(raw);
     if (!parsed) throw Error("\u65E0\u6CD5\u8BC6\u522B\u4EFB\u52A1\uFF0C\u8BF7\u91CD\u65B0\u6253\u5F00\u65E5\u671F\u3002");
     const normalized = raw.replace(/^(\s*)[+*](?=\s)/, "$1-");
-    const changed = rewriteTaskLine(normalized, { ...parsed, ...patch }, this.dateFormat(), this.settings.linkDates);
+    const draft = normalizeFollowUpDraft({ ...parsed, ...patch }, parsed, todayIso());
+    const changed = rewriteTaskLine(normalized, draft, this.dateFormat(), this.settings.linkDates);
     if (normalized === raw) return changed;
     return changed.replace(/^(\s*)-/, raw.match(/^\s*[+*]/)[0]);
   }
